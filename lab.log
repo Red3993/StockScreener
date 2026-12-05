@@ -1,0 +1,117 @@
+[19:14:20] volume 200/2953
+[19:14:29] volume 400/2953
+[19:14:37] volume 600/2953
+[19:14:45] volume 800/2953
+[19:14:53] volume 1000/2953
+[19:15:01] volume 1200/2953
+[19:15:09] volume 1400/2953
+[19:15:17] volume 1600/2953
+[19:15:25] volume 1800/2953
+[19:15:33] volume 2000/2953
+[19:15:42] volume 2200/2953
+[19:15:50] volume 2400/2953
+[19:15:57] volume 2600/2953
+[19:16:06] volume 2800/2953
+[19:16:12] volume 2953/2953
+[19:16:12] volume: 2953 stocks with data
+[19:16:26] signals: 26 built; events golden 4642, death 5066, x200up 14716, x200dn 14970, x50up 37470, macd_bull 54782, macd_bull_low 34842, macd_bear 54728, macd_zero 30281, rsi_lt30 15247, rsi_exit30 16031, rsi_gt70 21399, hi52 13748, lo52 7802, bb_break 17458, bb_low 34660, drop10 28138, jump8 21089, rsi_div 10161, vol_spike 15566, breakaway 16126, ins_buy 2507, ins_cluster 397, ins_ceo 808, cong_buy 1420, cong_rel 451
+  return fnb._ureduce(a, func=_nanmedian, keepdims=keepdims,
+[19:16:27] combos: 16,426 (26 signals, 22 filters, 325 pairs, 2529 triples)
+[19:16:27] tested 0/16,426 combinations (1 with enough events), 136s
+[19:16:29] tested 500/16,426 combinations (374 with enough events), 139s
+[19:16:32] tested 1,000/16,426 combinations (784 with enough events), 142s
+[19:16:36] tested 1,500/16,426 combinations (1,256 with enough events), 145s
+[19:16:39] tested 2,000/16,426 combinations (1,744 with enough events), 149s
+[19:16:42] tested 2,500/16,426 combinations (2,167 with enough events), 152s
+[19:16:45] tested 3,000/16,426 combinations (2,589 with enough events), 155s
+[19:16:48] tested 3,500/16,426 combinations (2,954 with enough events), 158s
+[19:16:52] tested 4,000/16,426 combinations (3,400 with enough events), 161s
+[19:16:55] tested 4,500/16,426 combinations (3,880 with enough events), 164s
+[19:16:57] tested 5,000/16,426 combinations (4,357 with enough events), 167s
+[19:17:00] tested 5,500/16,426 combinations (4,801 with enough events), 170s
+[19:17:03] tested 6,000/16,426 combinations (5,095 with enough events), 172s
+[19:17:05] tested 6,500/16,426 combinations (5,392 with enough events), 175s
+[19:17:08] tested 7,000/16,426 combinations (5,687 with enough events), 177s
+[19:17:10] tested 7,500/16,426 combinations (6,071 with enough events), 180s
+[19:17:13] tested 8,000/16,426 combinations (6,500 with enough events), 182s
+[19:17:16] tested 8,500/16,426 combinations (6,930 with enough events), 185s
+[19:17:19] tested 9,000/16,426 combinations (7,367 with enough events), 188s
+[19:17:22] tested 9,500/16,426 combinations (7,835 with enough events), 191s
+[19:17:25] tested 10,000/16,426 combinations (8,292 with enough events), 194s
+[19:17:28] tested 10,500/16,426 combinations (8,756 with enough events), 197s
+[19:17:30] tested 11,000/16,426 combinations (9,185 with enough events), 200s
+[19:17:33] tested 11,500/16,426 combinations (9,547 with enough events), 202s
+[19:17:36] tested 12,000/16,426 combinations (9,921 with enough events), 205s
+[19:17:38] tested 12,500/16,426 combinations (10,280 with enough events), 208s
+[19:17:41] tested 13,000/16,426 combinations (10,677 with enough events), 210s
+[19:17:43] tested 13,500/16,426 combinations (11,007 with enough events), 213s
+[19:17:46] tested 14,000/16,426 combinations (11,233 with enough events), 215s
+[19:17:49] tested 14,500/16,426 combinations (11,489 with enough events), 218s
+[19:17:53] tested 15,000/16,426 combinations (11,867 with enough events), 222s
+[19:17:56] tested 15,500/16,426 combinations (12,272 with enough events), 226s
+[19:18:00] tested 16,000/16,426 combinations (12,613 with enough events), 229s
+[19:18:02] tested 16,426; 12,810 had 40+ events
+[19:18:10] wrote /tmp/signals.json (4.39 MB) in 239s
+[19:18:12] panel: 2953 stocks, 753 days, insiders since 2025-12-05
+[19:18:18] rally backtest 0/99
+[19:18:25] rally backtest 20/99
+[19:18:32] rally backtest 40/99
+[19:18:39] rally backtest 60/99
+[19:18:46] rally backtest 80/99
+[19:18:53] rally: live 2880 stocks, 277 tens
+[19:18:53] panel: 24 monthly rebalances 2024-12-31 .. 2026-11-30
+[19:18:55] all: month 1/24 (2024-12-31), 16,383 strategies, 1s
+[19:18:56] all: month 2/24 (2025-01-31), 16,383 strategies, 2s
+[19:18:57] all: month 3/24 (2025-02-28), 16,383 strategies, 3s
+[19:18:58] all: month 4/24 (2025-03-31), 16,383 strategies, 5s
+[19:18:59] all: month 5/24 (2025-04-30), 16,383 strategies, 6s
+[19:19:00] all: month 6/24 (2025-05-30), 16,383 strategies, 7s
+[19:19:01] all: month 7/24 (2025-06-30), 16,383 strategies, 8s
+[19:19:03] all: month 8/24 (2025-07-31), 16,383 strategies, 9s
+[19:19:04] all: month 9/24 (2025-08-29), 16,383 strategies, 10s
+[19:19:05] all: month 10/24 (2025-09-30), 16,383 strategies, 11s
+[19:19:06] all: month 11/24 (2025-10-31), 16,383 strategies, 13s
+[19:19:07] all: month 12/24 (2025-11-28), 16,383 strategies, 14s
+[19:19:09] all: month 13/24 (2025-12-31), 16,383 strategies, 15s
+[19:19:10] all: month 14/24 (2026-01-30), 16,383 strategies, 16s
+[19:19:11] all: month 15/24 (2026-02-27), 16,383 strategies, 18s
+[19:19:12] all: month 16/24 (2026-03-31), 16,383 strategies, 19s
+[19:19:13] all: month 17/24 (2026-04-30), 16,383 strategies, 20s
+[19:19:15] all: month 18/24 (2026-05-29), 16,383 strategies, 21s
+[19:19:16] all: month 19/24 (2026-06-30), 16,383 strategies, 22s
+[19:19:17] all: month 20/24 (2026-07-31), 16,383 strategies, 24s
+[19:19:18] all: month 21/24 (2026-08-31), 16,383 strategies, 25s
+[19:19:19] all: month 22/24 (2026-09-30), 16,383 strategies, 26s
+[19:19:21] all: month 23/24 (2026-10-30), 16,383 strategies, 27s
+[19:19:22] all: month 24/24 (2026-11-30), 16,383 strategies, 28s
+  m_tr = np.nanmean(tr, 1)
+  var = nanvar(a, axis=axis, dtype=dtype, out=out, ddof=ddof,
+[19:19:22] all: done; train/test rank corr -0.25
+[19:19:23] sp500: month 1/24 (2024-12-31), 16,383 strategies, 1s
+[19:19:23] sp500: month 2/24 (2025-01-31), 16,383 strategies, 1s
+[19:19:23] sp500: month 3/24 (2025-02-28), 16,383 strategies, 1s
+[19:19:24] sp500: month 4/24 (2025-03-31), 16,383 strategies, 1s
+[19:19:24] sp500: month 5/24 (2025-04-30), 16,383 strategies, 2s
+[19:19:24] sp500: month 6/24 (2025-05-30), 16,383 strategies, 2s
+[19:19:25] sp500: month 7/24 (2025-06-30), 16,383 strategies, 2s
+[19:19:25] sp500: month 8/24 (2025-07-31), 16,383 strategies, 2s
+[19:19:25] sp500: month 9/24 (2025-08-29), 16,383 strategies, 3s
+[19:19:25] sp500: month 10/24 (2025-09-30), 16,383 strategies, 3s
+[19:19:26] sp500: month 11/24 (2025-10-31), 16,383 strategies, 3s
+[19:19:26] sp500: month 12/24 (2025-11-28), 16,383 strategies, 4s
+[19:19:26] sp500: month 13/24 (2025-12-31), 16,383 strategies, 4s
+[19:19:27] sp500: month 14/24 (2026-01-30), 16,383 strategies, 4s
+[19:19:27] sp500: month 15/24 (2026-02-27), 16,383 strategies, 4s
+[19:19:27] sp500: month 16/24 (2026-03-31), 16,383 strategies, 5s
+[19:19:27] sp500: month 17/24 (2026-04-30), 16,383 strategies, 5s
+[19:19:28] sp500: month 18/24 (2026-05-29), 16,383 strategies, 5s
+[19:19:28] sp500: month 19/24 (2026-06-30), 16,383 strategies, 6s
+[19:19:28] sp500: month 20/24 (2026-07-31), 16,383 strategies, 6s
+[19:19:28] sp500: month 21/24 (2026-08-31), 16,383 strategies, 6s
+[19:19:29] sp500: month 22/24 (2026-09-30), 16,383 strategies, 6s
+[19:19:29] sp500: month 23/24 (2026-10-30), 16,383 strategies, 7s
+[19:19:29] sp500: month 24/24 (2026-11-30), 16,383 strategies, 7s
+  m_tr = np.nanmean(tr, 1)
+  var = nanvar(a, axis=axis, dtype=dtype, out=out, ddof=ddof,
+[19:19:29] sp500: done; train/test rank corr -0.21
+[19:19:29] wrote /tmp/lab.json (0.13 MB) in 79s
