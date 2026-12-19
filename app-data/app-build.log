@@ -1,0 +1,256 @@
+[    0.9s] caches: yahoo 3113, insiders 3092, news 3113
+[    1.0s] universe IWB: 1023 equities
+[    1.1s] universe IVV: 503 equities
+[    1.2s] universe IJH: 410 equities
+[    1.5s] universe IJR: 665 equities
+[    1.6s] universe IWM: 1974 equities
+[    1.6s] universe union: 3006 tickers
+[    1.7s] HEALTH cik_unmapped: 16 tickers without SEC CIK: HOLX, TOWN, NBN, HIFS, FRBA, RCBC, ASBH, INH, AKE, ADRO, PDLI, GTXI, P5N994, SBT, THRD, TSE
+[    1.8s] submissions 0/2990
+[   39.7s] submissions 300/2990
+[   78.0s] submissions 600/2990
+[  117.1s] submissions 900/2990
+[  157.9s] submissions 1200/2990
+[  197.9s] submissions 1500/2990
+[  237.8s] submissions 1800/2990
+[  277.2s] submissions 2100/2990
+[  317.8s] submissions 2400/2990
+[  359.2s] submissions 2700/2990
+[  683.0s] prices: recent-session fill 2026-12-18 -> 2026-12-18
+[  683.0s] dropping incomplete last session 2026-12-18 (99% missing)
+[  683.0s] prices: 2990 tickers x 752 days, last 2026-12-17
+[  685.5s] benchmarks: ['IWM', 'QQQ', 'SPY']
+[  685.5s] yahoo: refreshing 659 tickers (100 top)
+HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"No fundamentals data found for symbol: LYCA"}}}
+HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"No fundamentals data found for symbol: TOP"}}}
+HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"No fundamentals data found for symbol: PUSA"}}}
+HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"No fundamentals data found for symbol: EML"}}}
+[  893.4s]   yahoo 200/659
+[ 1102.4s]   yahoo 400/659
+HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"No fundamentals data found for symbol: IMKTA"}}}
+HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"No fundamentals data found for symbol: ODC"}}}
+HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"No fundamentals data found for symbol: RHLD"}}}
+HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"No fundamentals data found for symbol: IA"}}}
+HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"No fundamentals data found for symbol: FRAF"}}}
+HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"No fundamentals data found for symbol: CBK"}}}
+HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"No fundamentals data found for symbol: FRD"}}}
+HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"No fundamentals data found for symbol: FBLA"}}}
+[ 1306.9s]   yahoo 600/659
+HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"No fundamentals data found for symbol: UTMD"}}}
+HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"No fundamentals data found for symbol: SNFCA"}}}
+HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"No fundamentals data found for symbol: MLP"}}}
+HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"No fundamentals data found for symbol: CHCI"}}}
+HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"No fundamentals data found for symbol: ZSQR"}}}
+HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"No fundamentals data found for symbol: OPTX"}}}
+[ 1506.5s] insiders 0/2990 (budget left 30000, SEC calls 2991)
+[ 1514.4s] insiders 200/2990 (budget left 29955, SEC calls 3036)
+[ 1527.9s] insiders 400/2990 (budget left 29870, SEC calls 3121)
+[ 1533.6s] insiders 600/2990 (budget left 29843, SEC calls 3148)
+[ 1541.2s] insiders 800/2990 (budget left 29801, SEC calls 3190)
+[ 1545.7s] insiders 1000/2990 (budget left 29778, SEC calls 3213)
+[ 1552.6s] insiders 1200/2990 (budget left 29747, SEC calls 3244)
+[ 1557.8s] insiders 1400/2990 (budget left 29724, SEC calls 3267)
+[ 1561.1s] insiders 1600/2990 (budget left 29710, SEC calls 3281)
+[ 1568.6s] insiders 1800/2990 (budget left 29674, SEC calls 3317)
+[ 1574.3s] insiders 2000/2990 (budget left 29647, SEC calls 3344)
+[ 1581.7s] insiders 2200/2990 (budget left 29607, SEC calls 3384)
+[ 1588.7s] insiders 2400/2990 (budget left 29570, SEC calls 3421)
+[ 1593.7s] insiders 2600/2990 (budget left 29549, SEC calls 3442)
+[ 1597.2s] insiders 2800/2990 (budget left 29539, SEC calls 3452)
+[ 5179.9s] news done
+[ 5180.0s] downloading companyfacts.zip
+[ 5190.6s] fundamentals: 2990 tickers on 4 processes
+[ 5196.1s] fundamentals 0/2990 (rss 2307 MB)
+[ 5218.8s] fundamentals 200/2990 (rss 2307 MB)
+[ 5238.8s] fundamentals 400/2990 (rss 2307 MB)
+[ 5260.1s] fundamentals 600/2990 (rss 2329 MB)
+[ 5279.1s] fundamentals 800/2990 (rss 2355 MB)
+[ 5283.7s] HEALTH fundamentals: FPS: TypeError: unsupported operand type(s) for +: 'float' and 'NoneType'
+Traceback (most recent call last):
+  File "/home/runner/work/StockScreener/StockScreener/jobs/app/build_all.py", line 384, in one
+    mom = momentum_block(px_series, uvol[yt] if len(uvol) and yt in uvol.columns else None, U, yc.get("opt"), prof,
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/StockScreener/StockScreener/jobs/lib/momentum.py", line 79, in momentum_block
+    trend = np.nanmean([_pct_rank(U["vs50"], vs50), _pct_rank(U["vs200"], vs200), _pct_rank(U["gap"], gap),
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/numpy/lib/_nanfunctions_impl.py", line 1045, in nanmean
+    tot = np.sum(arr, axis=axis, dtype=dtype, out=out, keepdims=keepdims,
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/numpy/_core/fromnumeric.py", line 2463, in sum
+    return _wrapreduction(
+           ^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/numpy/_core/fromnumeric.py", line 83, in _wrapreduction
+    return ufunc.reduce(obj, axis, dtype, out, **passkwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: unsupported operand type(s) for +: 'float' and 'NoneType'
+[ 5287.5s] HEALTH xbrl_missing: OZK: no companyfacts
+[ 5293.0s] HEALTH fundamentals: MWH: TypeError: unsupported operand type(s) for +: 'float' and 'NoneType'
+Traceback (most recent call last):
+  File "/home/runner/work/StockScreener/StockScreener/jobs/app/build_all.py", line 384, in one
+    mom = momentum_block(px_series, uvol[yt] if len(uvol) and yt in uvol.columns else None, U, yc.get("opt"), prof,
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/StockScreener/StockScreener/jobs/lib/momentum.py", line 79, in momentum_block
+    trend = np.nanmean([_pct_rank(U["vs50"], vs50), _pct_rank(U["vs200"], vs200), _pct_rank(U["gap"], gap),
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/numpy/lib/_nanfunctions_impl.py", line 1045, in nanmean
+    tot = np.sum(arr, axis=axis, dtype=dtype, out=out, keepdims=keepdims,
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/numpy/_core/fromnumeric.py", line 2463, in sum
+    return _wrapreduction(
+           ^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/numpy/_core/fromnumeric.py", line 83, in _wrapreduction
+    return ufunc.reduce(obj, axis, dtype, out, **passkwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: unsupported operand type(s) for +: 'float' and 'NoneType'
+[ 5296.3s] fundamentals 1000/2990 (rss 2377 MB)
+[ 5316.1s] fundamentals 1200/2990 (rss 2401 MB)
+[ 5335.5s] fundamentals 1400/2990 (rss 2422 MB)
+[ 5356.2s] HEALTH xbrl_missing: PFBC: no companyfacts
+[ 5359.4s] fundamentals 1600/2990 (rss 2443 MB)
+[ 5365.8s] HEALTH fundamentals: INFQ: TypeError: unsupported operand type(s) for +: 'float' and 'NoneType'
+Traceback (most recent call last):
+  File "/home/runner/work/StockScreener/StockScreener/jobs/app/build_all.py", line 384, in one
+    mom = momentum_block(px_series, uvol[yt] if len(uvol) and yt in uvol.columns else None, U, yc.get("opt"), prof,
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/StockScreener/StockScreener/jobs/lib/momentum.py", line 79, in momentum_block
+    trend = np.nanmean([_pct_rank(U["vs50"], vs50), _pct_rank(U["vs200"], vs200), _pct_rank(U["gap"], gap),
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/numpy/lib/_nanfunctions_impl.py", line 1045, in nanmean
+    tot = np.sum(arr, axis=axis, dtype=dtype, out=out, keepdims=keepdims,
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/numpy/_core/fromnumeric.py", line 2463, in sum
+    return _wrapreduction(
+           ^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/numpy/_core/fromnumeric.py", line 83, in _wrapreduction
+    return ufunc.reduce(obj, axis, dtype, out, **passkwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: unsupported operand type(s) for +: 'float' and 'NoneType'
+[ 5370.3s] fundamentals 1800/2990 (rss 2468 MB)
+[ 5377.1s] HEALTH fundamentals: SHAZ: TypeError: unsupported operand type(s) for +: 'float' and 'NoneType'
+Traceback (most recent call last):
+  File "/home/runner/work/StockScreener/StockScreener/jobs/app/build_all.py", line 384, in one
+    mom = momentum_block(px_series, uvol[yt] if len(uvol) and yt in uvol.columns else None, U, yc.get("opt"), prof,
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/StockScreener/StockScreener/jobs/lib/momentum.py", line 79, in momentum_block
+    trend = np.nanmean([_pct_rank(U["vs50"], vs50), _pct_rank(U["vs200"], vs200), _pct_rank(U["gap"], gap),
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/numpy/lib/_nanfunctions_impl.py", line 1045, in nanmean
+    tot = np.sum(arr, axis=axis, dtype=dtype, out=out, keepdims=keepdims,
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/numpy/_core/fromnumeric.py", line 2463, in sum
+    return _wrapreduction(
+           ^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/numpy/_core/fromnumeric.py", line 83, in _wrapreduction
+    return ufunc.reduce(obj, axis, dtype, out, **passkwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: unsupported operand type(s) for +: 'float' and 'NoneType'
+[ 5382.7s] fundamentals 2000/2990 (rss 2486 MB)
+[ 5392.0s] HEALTH fundamentals: BOBS: TypeError: unsupported operand type(s) for +: 'float' and 'NoneType'
+Traceback (most recent call last):
+  File "/home/runner/work/StockScreener/StockScreener/jobs/app/build_all.py", line 384, in one
+    mom = momentum_block(px_series, uvol[yt] if len(uvol) and yt in uvol.columns else None, U, yc.get("opt"), prof,
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/StockScreener/StockScreener/jobs/lib/momentum.py", line 79, in momentum_block
+    trend = np.nanmean([_pct_rank(U["vs50"], vs50), _pct_rank(U["vs200"], vs200), _pct_rank(U["gap"], gap),
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/numpy/lib/_nanfunctions_impl.py", line 1045, in nanmean
+    tot = np.sum(arr, axis=axis, dtype=dtype, out=out, keepdims=keepdims,
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/numpy/_core/fromnumeric.py", line 2463, in sum
+    return _wrapreduction(
+           ^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/numpy/_core/fromnumeric.py", line 83, in _wrapreduction
+    return ufunc.reduce(obj, axis, dtype, out, **passkwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: unsupported operand type(s) for +: 'float' and 'NoneType'
+[ 5397.8s] fundamentals 2200/2990 (rss 2506 MB)
+[ 5414.8s] fundamentals 2400/2990 (rss 2526 MB)
+[ 5417.9s] HEALTH fundamentals: SGP: TypeError: unsupported operand type(s) for +: 'float' and 'NoneType'
+Traceback (most recent call last):
+  File "/home/runner/work/StockScreener/StockScreener/jobs/app/build_all.py", line 384, in one
+    mom = momentum_block(px_series, uvol[yt] if len(uvol) and yt in uvol.columns else None, U, yc.get("opt"), prof,
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/StockScreener/StockScreener/jobs/lib/momentum.py", line 79, in momentum_block
+    trend = np.nanmean([_pct_rank(U["vs50"], vs50), _pct_rank(U["vs200"], vs200), _pct_rank(U["gap"], gap),
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/numpy/lib/_nanfunctions_impl.py", line 1045, in nanmean
+    tot = np.sum(arr, axis=axis, dtype=dtype, out=out, keepdims=keepdims,
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/numpy/_core/fromnumeric.py", line 2463, in sum
+    return _wrapreduction(
+           ^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/numpy/_core/fromnumeric.py", line 83, in _wrapreduction
+    return ufunc.reduce(obj, axis, dtype, out, **passkwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: unsupported operand type(s) for +: 'float' and 'NoneType'
+[ 5423.4s] HEALTH fundamentals: OFRM: TypeError: unsupported operand type(s) for +: 'float' and 'NoneType'
+Traceback (most recent call last):
+  File "/home/runner/work/StockScreener/StockScreener/jobs/app/build_all.py", line 384, in one
+    mom = momentum_block(px_series, uvol[yt] if len(uvol) and yt in uvol.columns else None, U, yc.get("opt"), prof,
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/StockScreener/StockScreener/jobs/lib/momentum.py", line 79, in momentum_block
+    trend = np.nanmean([_pct_rank(U["vs50"], vs50), _pct_rank(U["vs200"], vs200), _pct_rank(U["gap"], gap),
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/numpy/lib/_nanfunctions_impl.py", line 1045, in nanmean
+    tot = np.sum(arr, axis=axis, dtype=dtype, out=out, keepdims=keepdims,
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/numpy/_core/fromnumeric.py", line 2463, in sum
+    return _wrapreduction(
+           ^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/numpy/_core/fromnumeric.py", line 83, in _wrapreduction
+    return ufunc.reduce(obj, axis, dtype, out, **passkwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: unsupported operand type(s) for +: 'float' and 'NoneType'
+[ 5425.1s] HEALTH fundamentals: APC: TypeError: unsupported operand type(s) for +: 'float' and 'NoneType'
+Traceback (most recent call last):
+  File "/home/runner/work/StockScreener/StockScreener/jobs/app/build_all.py", line 384, in one
+    mom = momentum_block(px_series, uvol[yt] if len(uvol) and yt in uvol.columns else None, U, yc.get("opt"), prof,
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/StockScreener/StockScreener/jobs/lib/momentum.py", line 79, in momentum_block
+    trend = np.nanmean([_pct_rank(U["vs50"], vs50), _pct_rank(U["vs200"], vs200), _pct_rank(U["gap"], gap),
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/numpy/lib/_nanfunctions_impl.py", line 1045, in nanmean
+    tot = np.sum(arr, axis=axis, dtype=dtype, out=out, keepdims=keepdims,
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/numpy/_core/fromnumeric.py", line 2463, in sum
+    return _wrapreduction(
+           ^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/numpy/_core/fromnumeric.py", line 83, in _wrapreduction
+    return ufunc.reduce(obj, axis, dtype, out, **passkwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: unsupported operand type(s) for +: 'float' and 'NoneType'
+[ 5427.1s] fundamentals 2600/2990 (rss 2541 MB)
+[ 5434.3s] HEALTH fundamentals: EIKN: TypeError: unsupported operand type(s) for +: 'float' and 'NoneType'
+Traceback (most recent call last):
+  File "/home/runner/work/StockScreener/StockScreener/jobs/app/build_all.py", line 384, in one
+    mom = momentum_block(px_series, uvol[yt] if len(uvol) and yt in uvol.columns else None, U, yc.get("opt"), prof,
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/StockScreener/StockScreener/jobs/lib/momentum.py", line 79, in momentum_block
+    trend = np.nanmean([_pct_rank(U["vs50"], vs50), _pct_rank(U["vs200"], vs200), _pct_rank(U["gap"], gap),
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/numpy/lib/_nanfunctions_impl.py", line 1045, in nanmean
+    tot = np.sum(arr, axis=axis, dtype=dtype, out=out, keepdims=keepdims,
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/numpy/_core/fromnumeric.py", line 2463, in sum
+    return _wrapreduction(
+           ^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/numpy/_core/fromnumeric.py", line 83, in _wrapreduction
+    return ufunc.reduce(obj, axis, dtype, out, **passkwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: unsupported operand type(s) for +: 'float' and 'NoneType'
+[ 5440.4s] fundamentals 2800/2990 (rss 2559 MB)
+[ 5451.4s] scoring (rss 2575 MB)
+[ 5452.6s] score history
+[ 5459.2s] rally: scoring + backtest (rss 2742 MB)
+[ 5467.8s] rally backtest 0/99
+[ 5477.1s] rally backtest 20/99
+[ 5485.5s] rally backtest 40/99
+[ 5494.1s] rally backtest 60/99
+[ 5504.0s] rally backtest 80/99
+[ 5512.7s] rally: live 2887 stocks, 285 tens
+[ 5513.6s] track records: {'congress_buys': 4725, 'congress_priced': 4722, 'congress_ranked': 66, 'insider_buys': 9263, 'insider_priced': 9164, 'insiders_ranked': 618}
+[ 5513.6s] output: 2988 tickers, rss 3622 MB
+[ 5515.1s] output rows 2979, rss 3622 MB
+[ 5525.8s] wrote index (5.2 MB, 2979 rows) + 96 shards (total 92.6 MB, largest 1.41 MB); health 12
+exit ok
+insights: 2736 quality, 627 insider clusters, 2566 weighted overall, 2294 implied prices, 27 tests, luck bar t=2.57, 1.11 MB, 2.9s
