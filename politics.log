@@ -1,0 +1,6 @@
+[    0.1s] cache: 1502 filings, 19420 trades
+[    4.1s] 2024: 451 PTR filings in index
+[    4.1s] 2025: 515 PTR filings in index
+[    4.2s] 2026: 536 PTR filings in index
+[    4.2s] senate: merged 3070 trades (file generated 2026-12-26T01:41:41+00:00)
+[    4.3s] wrote politics.json: {'filings': 1502, 'paper_skipped': 196, 'errors': 0, 'trades': 19420, 'with_ticker': 16783, 'new_this_run': 0, 'senate': {'trades': 3070, 'generated': '2026-12-26T01:41:41+00:00', 'reports': 376, 'source': 'kadoa-org/congress-trading-monitor (2026-12-25T09:07:43+01:00 Daily refresh: 2026-12-25)', 'matched': 1969}, 'coverage': 'House + Senate'}
